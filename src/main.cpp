@@ -2,6 +2,7 @@
 
 int main(int argc, char** argv)
 {
-    std::cout<<"фщытвфыщтащфх\n";
+    std::cout<<"Hey\n";
     return 0;
+
 }
